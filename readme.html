@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Météo Tunisie - README</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #ffffff; /* White background */
+            margin: 0;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #1e3c72; /* Dark blue */
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #2a5298; /* Blue */
+            margin-top: 30px;
+            border-bottom: 1px solid #d0dfff;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #cce0ff;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #e6f0ff; /* Light blue */
+            color: #1e3c72;
+        }
+        .highlight {
+            background-color: #f0f7ff; /* Very light blue */
+            padding: 15px;
+            border-left: 5px solid #2a5298;
+            border-radius: 4px;
+            font-family: monospace;
+            margin: 15px 0;
+            color: #1e3c72;
+        }
+        code {
+            background-color: #e6f0ff;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+            color: #1e3c72;
+            border: 1px solid #cce0ff;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        a {
+            color: #2a5298;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+            border-top: 1px solid #d0dfff;
+            padding-top: 20px;
+        }
+        @media print {
+            body { padding: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌤️ Météo Tunisie — Documentation</h1>
+    
+    <p><strong>Technologies :</strong> PHP, CSS, Python (sans Flask)<br>
+    <strong>Source des données :</strong> Open-Meteo API</p>
+
+    <h2>1. Structure du projet</h2>
+    <p>Assurez-vous que ces 5 fichiers sont dans le même dossier (ex: <code>weather-app</code>) :</p>
+    <table>
+        <tr><th>Fichier</th><th>Rôle</th></tr>
+        <tr><td><code>home_page.php</code></td><td>Page d'accueil</td></tr>
+        <tr><td><code>formulair.php</code></td><td>Formulaire de saisie de la ville</td></tr>
+        <tr><td><code>dashboard.php</code></td><td>Tableau de bord (Résultats météo)</td></tr>
+        <tr><td><code>contact.php</code></td><td>Page de contact et sources</td></tr>
+        <tr><td><code>weather.py</code></td><td>Script Python pour l'API</td></tr>
+    </table>
+
+    <h2>2. Prérequis</h2>
+    <ul>
+        <li><strong>PHP</strong> (7.4 ou supérieur) installé.</li>
+        <li><strong>Python 3</strong> installé (Cochez "Add Python to PATH" sur Windows).</li>
+        <li>Une connexion Internet.</li>
+    </ul>
+
+    <h2>3. Lancement de l'application</h2>
+    <p><strong>Étape 1 :</strong> Ouvrir le terminal dans le dossier du projet.</p>
+    <div class="highlight">cd chemin/vers/weather-app</div>
+    
+    <p><strong>Étape 2 :</strong> Lancer le serveur PHP.</p>
+    <div class="highlight">php -S localhost:8000</div>
+    
+    <p><strong>Étape 3 :</strong> Ouvrir le navigateur à l'adresse :</p>
+    <div class="highlight">http://localhost:8000/home_page.php</div>
+
+    <h2>4. Comment utiliser l'application ?</h2>
+    <ol>
+        <li>Cliquez sur <strong>"Commencer"</strong>.</li>
+        <li>Entrez une ville tunisienne (ex: Tunis, Sousse, Sfax, Hammamet).</li>
+        <li>Cliquez sur <strong>"Voir la météo"</strong>.</li>
+        <li>Consultez la température, l'index UV, l'humidité et les prévisions horaires.</li>
+    </ol>
+
+    <h2>5. Dépannage Rapide</h2>
+    <table>
+        <tr><th>Problème</th><th>Solution</th></tr>
+        <tr><td>Erreur inconnue (Dashboard)</td><td>Modifiez <code>dashboard.php</code> et remplacez <code>'python'</code> par le chemin complet (ex: <code>C:\Python312\python.exe</code>).</td></tr>
+        <tr><td>Page blanche</td><td>Vérifiez que le serveur PHP tourne dans le bon dossier.</td></tr>
+        <tr><td>Ville introuvable</td><td>Vérifiez l'orthographe. Seules les villes dans <code>weather.py</code> sont acceptées.</td></tr>
+    </table>
+    </div>
+
+</body>
+</html>
